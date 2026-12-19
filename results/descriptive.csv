@@ -1,0 +1,7 @@
+"Sex","Scenario","N","Mean","Median","SD","IQR"
+"Female","Original",64,42.168078125,40.684,14.9146205942354,21.229
+"Male","Original",64,48.010203125,29.3705,109.703488297215,23.5745
+"Female","Extreme outliers excluded",64,42.168078125,40.684,14.9146205942354,21.229
+"Male","Extreme outliers excluded",63,34.4865555555556,28.842,18.3106099084284,23.0435
+"Female","All flagged outliers excluded",64,42.168078125,40.684,14.9146205942354,21.229
+"Male","All flagged outliers excluded",62,33.5911774193548,28.5585,17.0129241831934,22.41375
